@@ -722,6 +722,12 @@ endif # GMS Express
 endif # GRF disable
 endif # tablet without GMS-Express
 
+BUILD_WITH_GAPPS_CONFIG := true
+ifeq ($(BUILD_WITH_GAPPS_CONFIG),true)
+PRODUCT_BROKEN_VERIFY_USES_LIBRARIES := true
+$(call inherit-product-if-exists, vendor/rockchip/google/gapps.mk)
+endif
+
 # By default, enable zram; experiment can toggle the flag,
 # which takes effect on boot
 PRODUCT_PROPERTY_OVERRIDES += \
