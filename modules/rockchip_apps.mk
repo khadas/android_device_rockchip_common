@@ -21,4 +21,5 @@ PRODUCT_PACKAGES += \
     RkExplorer \
     StressTest \
     RKUpdateService \
-    OTAService
+    OTAService \
+    DeepSeek
