@@ -7,6 +7,7 @@ allow vendor_install_recovery boot_block_device:blk_file { write read open getat
 allow vendor_install_recovery block_device:dir { search read open getattr };
 allow vendor_install_recovery baseparameter_block_device:blk_file { read write };
 allow vendor_install_recovery e2fsck_cache_block_device:blk_file { read write };
+allow vendor_install_recovery e2fsck_custom_block_device:blk_file { read write };
 allow vendor_install_recovery mnt_media_rw_file:dir { read search open getattr };
 allow vendor_install_recovery fuseblk:dir { read search open getattr };
 allow vendor_install_recovery fuseblk:file { read open getattr };

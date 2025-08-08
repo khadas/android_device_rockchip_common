@@ -32,6 +32,8 @@ recovery_only(`
 
     allow recovery e2fsck_cache_block_device:blk_file ioctl;
     allowxperm recovery e2fsck_cache_block_device:blk_file ioctl { BLKPBSZGET };
+    allow recovery e2fsck_custom_block_device:blk_file ioctl;
+    allowxperm recovery e2fsck_custom_block_device:blk_file ioctl { BLKPBSZGET };
 
     allow shell rootfs:file { entrypoint read};
     allow recovery sysfs_power:dir {search};

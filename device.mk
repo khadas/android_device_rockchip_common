@@ -722,6 +722,9 @@ endif # GMS Express
 endif # GRF disable
 endif # tablet without GMS-Express
 
+$(shell mkdir -p $(OUT_DIR)/target/product/$(TARGET_PRODUCT))
+$(shell cp -r $(LOCAL_PATH)/custom_img/custom.img $(OUT_DIR)/target/product/$(TARGET_PRODUCT)/)
+
 BUILD_WITH_GAPPS_CONFIG := true
 ifeq ($(BUILD_WITH_GAPPS_CONFIG),true)
 PRODUCT_BROKEN_VERIFY_USES_LIBRARIES := true
