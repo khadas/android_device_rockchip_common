@@ -26,7 +26,7 @@ ifneq (,$(filter  mali-t860, $(TARGET_BOARD_PLATFORM_GPU)))
 PRODUCT_KERNEL_CONFIG += rk3399_gki.config
 endif
 else # Regular build
-PRODUCT_KERNEL_CONFIG := rockchip_defconfig android-14.config
+PRODUCT_KERNEL_CONFIG := kedge-2l_defconfig android-14.config
 ifeq ($(TARGET_BUILD_VARIANT), user)
 PRODUCT_KERNEL_CONFIG += non_debuggable.config
 endif
