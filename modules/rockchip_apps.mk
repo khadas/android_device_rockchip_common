@@ -22,4 +22,7 @@ PRODUCT_PACKAGES += \
     StressTest \
     RKUpdateService \
     OTAService \
+    SchPwrOnOff \
+    KSettings \
+    FactoryTest \
     DeepSeek
