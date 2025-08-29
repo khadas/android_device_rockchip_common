@@ -700,8 +700,6 @@ endif
 else ifeq ($(TARGET_BOARD_PLATFORM_PRODUCT),atv)
   PRODUCT_PROPERTY_OVERRIDES += \
        ro.com.google.clientidbase=android-rockchip-tv
-  PRODUCT_COPY_FILES += \
-       $(LOCAL_PATH)/bootanimation.zip:/system/media/bootanimation.zip
 
   $(call inherit-product, device/rockchip/common/modules/rockchip_apps_box.mk)
 
@@ -721,6 +719,9 @@ DEVICE_PACKAGE_OVERLAYS += device/rockchip/common/overlay_brightness
 endif # GMS Express
 endif # GRF disable
 endif # tablet without GMS-Express
+
+PRODUCT_COPY_FILES += \
+   $(LOCAL_PATH)/bootanimation.zip:/system/media/bootanimation.zip
 
 $(shell mkdir -p $(OUT_DIR)/target/product/$(TARGET_PRODUCT))
 $(shell cp -r $(LOCAL_PATH)/custom_img/custom.img $(OUT_DIR)/target/product/$(TARGET_PRODUCT)/)
