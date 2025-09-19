@@ -64,6 +64,8 @@ PRODUCT_PACKAGES += \
 
 TARGET_SYSTEM_PROP += device/rockchip/common/build/rockchip/rksdk.prop
 
+PRODUCT_PACKAGES += saveBaseParameter
+
 # Filesystem management tools
 PRODUCT_PACKAGES += \
     fsck.f2fs \
