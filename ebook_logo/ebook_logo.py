@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 '''
 Copyright    : Copyright (c) 2024 Rockchip Electronics Co. Ltd. All right reserved.
 Filename     : eink_logo.py

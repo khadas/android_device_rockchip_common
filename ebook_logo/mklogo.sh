@@ -4,7 +4,7 @@ if [ -z "$IMAGE_PATH" ]; then IMAGE_PATH=rockdev/Image-$TARGET_PRODUCT; echo IMA
 
 ebook_logo_py="device/rockchip/common/ebook_logo/ebook_logo.py"
 rkcfa_core_py="device/rockchip/common/ebook_logo/rkcfa_core.py"
-ebook_logo_tool="python $ebook_logo_py"
+ebook_logo_tool="python3 $ebook_logo_py"
 if [ -f $ebook_logo_py ] && [ -f $rkcfa_core_py ]; then
     EBOOK_PANEL_WIDTH=`get_build_var EBOOK_PANEL_WIDTH`; EBOOK_PANEL_WIDTH=${EBOOK_PANEL_WIDTH:-0}
     EBOOK_PANEL_HEIGHT=`get_build_var EBOOK_PANEL_HEIGHT`; EBOOK_PANEL_HEIGHT=${EBOOK_PANEL_HEIGHT:-0}
