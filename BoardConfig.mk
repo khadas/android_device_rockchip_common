@@ -133,7 +133,11 @@ BUILD_WITH_GO_OPT ?= false
 # Android 64-bit only
 DEVICE_IS_64BIT_ONLY ?= $(if $(filter %_64,$(TARGET_PRODUCT)),true,false)
 
+ifeq ($(TARGET_USE_CUSTOM_PARTITION),true)
 PRODUCT_FSTAB_TEMPLATE ?= device/rockchip/common/scripts/fstab_tools/fstab.in
+else
+PRODUCT_FSTAB_TEMPLATE ?= device/rockchip/rk3576/rk3576_ebook/fstab.in
+endif
 
 # Set var for building swap fstab files
 $(call soong_config_set,fstab_rockchip,low_ram,$(BUILD_WITH_GO_OPT))
